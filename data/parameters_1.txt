@@ -1,0 +1,5 @@
+G 1.487804e-34
+h 1
+epsilon 0
+t_max 366
+skip_days_output 1
